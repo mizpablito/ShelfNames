@@ -3,8 +3,8 @@
 
 [versions]
 de-oliver-fancyholograms = "2.10.0"
-io-papermc-paper-paper-api = "26.3.build.+"
-org-projectlombok-lombok = "1.18.42"
+io-papermc-paper-paper-api = "26.4.1.build.+"
+org-projectlombok-lombok = "1.18.48"
 
 [libraries]
 de-oliver-fancyholograms = { module = "de.oliver:FancyHolograms", version.ref = "de-oliver-fancyholograms" }
